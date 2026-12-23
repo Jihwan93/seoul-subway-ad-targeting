@@ -1,3 +1,10 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/banner_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/banner_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner_wide_dark.svg">
+  <img src="docs/images/banner_wide_light.svg" width="100%" alt="환승역애: 서울 지하철 광고 타겟팅">
+</picture>
+
 # 환승역애: 서울 지하철 광고 타겟팅
 
 | | |
@@ -6,7 +13,19 @@
 | **본인 역할** | 5인 팀에서 승하차 데이터 수집·전처리, 시간대별 군집화, 군집 레이블 통합(공동) 담당 |
 | **핵심 결과** | **230개 역을 4자리 프로파일로 유형화, 광고 후보 93개 역 분류** |
 
-![역 분류 지도](docs/images/station_tiers.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/kpi_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/kpi_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/kpi_wide_dark.svg">
+  <img src="docs/images/kpi_wide_light.svg" width="100%" alt="핵심 결과. 4자리 프로파일로 유형화: 230개 역 (서울 1~8호선, 2025년 평일 하차). 광고 후보 역 분류: 93개 역 (1군 45, 2군 17, 3군 31). 하루를 나눈 시간대: 4개 (승하차 규모와 하차 비율 기준)">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/station_tiers_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/station_tiers_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/station_tiers_wide_dark.svg">
+  <img src="docs/images/station_tiers_wide_light.svg" width="100%" alt="역 분류 지도: 1군 45개, 2군 17개, 3군 31개, 그 외 137개 역">
+</picture>
 
 ## 문제 정의
 - 같은 역도 아침에는 출근지, 저녁에는 주거지처럼 시간대마다 성격이 다름
@@ -21,7 +40,12 @@
 4. 출근지, 낮 상권, 주거지, 밤 상권 군집을 4자리 프로파일로 통합 (예: 사당역 1030)
 5. 프로파일과 하차 인원으로 1·2·3군 분류
 
-![시간대별 하차 비중](docs/images/alighting_by_hour.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/images/alighting_by_hour_mobile_dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/images/alighting_by_hour_mobile_light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/alighting_by_hour_wide_dark.svg">
+  <img src="docs/images/alighting_by_hour_wide_light.svg" width="100%" alt="시간대별 하차 비중: 9시 이전 21.2%, 9~17시 40.4%, 17~20시 24.4%, 20시 이후 14.0%">
+</picture>
 
 ## 주요 결과
 
